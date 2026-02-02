@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" fill="#d0d0d0">
+    <!-- AMAROK Double Arrow Watermark - matches the login page background -->
+    <!-- Upper arrow pointing up-right -->
+    <path d="M350 50 L650 50 L650 100 L450 100 L450 350 L700 350 L700 400 L400 400 L400 100 L350 100 Z" />
+    <!-- Lower arrow pointing down-left -->
+    <path d="M100 500 L400 500 L400 550 L150 550 L150 800 L450 800 L450 850 L100 850 Z" />
+</svg>

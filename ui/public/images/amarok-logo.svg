@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 120">
+    <!-- AMAROK Logo Placeholder -->
+    <!-- Lightning bolt icon -->
+    <path fill="#ed1c24" d="M50 5 L30 55 L45 55 L35 95 L70 45 L55 45 L65 5 Z" />
+
+    <!-- AMAROK Text -->
+    <text x="85" y="60" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1a1a1a">AMAROK</text>
+
+    <!-- Tagline -->
+    <text x="85" y="85" font-family="Arial, sans-serif" font-size="12" fill="#666666" letter-spacing="2">ULTIMATE
+        PERIMETER SECURITY</text>
+</svg>
